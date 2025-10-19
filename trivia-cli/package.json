@@ -1,0 +1,18 @@
+{
+  "name": "cli-trivia-game",
+  "version": "1.0.0",
+  "description": "An interactive CLI-based trivia game with timers and feedback",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node index.js"
+  },
+  "keywords": ["trivia", "cli", "game", "quiz"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "readline": "^1.3.0"
+  }
+}
+
